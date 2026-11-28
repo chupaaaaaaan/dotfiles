@@ -13,13 +13,13 @@ path_prepend() {
 
 # Go
 export GOBIN=~/.local/bin
-[[ -d /usr/local/go/bin ]] && path_prepend /usr/local/go/bin
+[[ -d ~/.local/go/bin ]] && path_prepend ~/.local/go/bin
 
 # Haskell (GHCup)
 [[ -f ~/.ghcup/env ]] && . ~/.ghcup/env
 
 # Python3
-[[ -d /usr/local/python/bin ]] && path_prepend /usr/local/python/bin
+[[ -d ~/.local/python/bin ]] && path_prepend ~/.local/python/bin
 
 # Graphviz
 export GRAPHVIZ_DOT=$(which dot)
